@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact - TelefonShop</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <img src="imagini/logo.svg" alt="Sigla magazinului TelefonShop">
+    <h1>Contact</h1>
+  </header>
+  <nav aria-label="Navigare principală">
+    <a href="index.html">Acasă</a>
+    <a href="produse.html">Produse</a>
+    <a href="despre.html">Despre noi</a>
+    <a href="program.html">Program</a>
+    <a href="galerie.html">Galerie</a>
+    <a href="contact.html" class="activ">Contact</a>
+  </nav>
+  <main>
+    <section class="panel">
+      <h2>Datele noastre</h2>
+      <p>Adresa: str. Exemplu 10, Chișinău</p>
+      <p>Telefon: 022 123 456</p>
+      <p>E-mail: contact@telefonshop.example.com</p>
+    </section>
+    <section>
+      <h2>Scrie-ne un mesaj</h2>
+      <form class="formular" action="#" method="post">
+        <label for="nume">Nume</label>
+        <input id="nume" name="nume" required>
+        <label for="email">E-mail</label>
+        <input id="email" name="email" type="email" required>
+        <label for="mesaj">Mesaj</label>
+        <textarea id="mesaj" name="mesaj" rows="4" required></textarea>
+        <button class="btn" type="submit">Trimite</button>
+      </form>
+    </section>
+  </main>
+  <footer>© 2026 TelefonShop</footer>
+</body>
+</html>
